@@ -11,6 +11,6 @@ int my_putstr(char const *str)
         my_putchar(str[i]);
         i = i + 1;
     }
-    return 0;
-
+    return (0);
 }
+
